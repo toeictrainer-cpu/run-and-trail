@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-11-29T02:51:07",
+  "collected_at": "2026-11-29T11:25:19",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 135,
+  "count": 134,
   "races": [
     {
       "id": "roadrun-41871",
@@ -1973,26 +1973,6 @@
       "reg_end": "2026-10-28",
       "start_time": "오전",
       "description": "아름다운 가을, 남원의 감성과 함께 달리는 최고의 순간!\n춘향의 고장 남원에서 펼쳐지는 특별한 레이스에\n러너 여러분들을 초대합니다.\n선착순 6000명 접수 및 입금자순 마감되므로 조기 마감될 수 있으니\n신청 및 입금을 서둘러 주시기 바랍니다!",
-      "added_at": "2026-09-05"
-    },
-    {
-      "id": "roadrun-41685",
-      "name": "목욕런 2026",
-      "date": "2026-11-28",
-      "events": "10km,5km",
-      "location": "월드컵공원 평화의 광장",
-      "organizer": "사우나 민족",
-      "phone": "070-4571-8805",
-      "homepage": "http://mokyokrun.shop",
-      "detail_no": "41685",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41685",
-      "region": "서울",
-      "reg_period": "2026년8월10일~2026년8월30일",
-      "reg_start": "2026-08-10",
-      "reg_end": "2026-08-30",
-      "start_time": "7:30",
-      "description": "행사명\n목욕런 2026\n행사일\n2026. 11. 28(토) 오전 8시 00분\n신청기간\n1차 신청 기간: 2026.8.10(월) ~ 2026.8.16(일)\n2차 신청 기간: 2026.8.24(월) ~ 2026.8.30(일)\n행사장소\n상암 월드컵공원(평화광장 집결)\n코스\n10km(10킬로미터), 5km(5킬로미터)\n참가비\n50,000원(5km), 60,000원(10km)\n참가자 지급품\n콜드플런지, 피니시팩(기념품), 기록칩, 메달, 음료, 간식 등\n* 지급품 목록은 변경될 수 있습니다.",
       "added_at": "2026-09-05"
     },
     {
