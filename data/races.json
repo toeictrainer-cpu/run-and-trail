@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-03T09:33:35",
+  "collected_at": "2026-12-03T15:25:12",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 28,
+  "count": 27,
   "races": [
     {
       "id": "roadrun-41941",
@@ -201,26 +201,6 @@
       "reg_end": "2026-10-30",
       "start_time": "09:00",
       "description": "2026 황영조 로드레이스\n2026.8.14 참가접수 시작합니다!\n하반기의 마지막은 정서진에서 안전하게 PB 세우세요!",
-      "added_at": "2026-09-05"
-    },
-    {
-      "id": "roadrun-41744",
-      "name": "2026 대전보문산트레일",
-      "date": "2026-12-06",
-      "events": "15km,10km",
-      "location": "오월드 주차장",
-      "organizer": "명품/파브코리아",
-      "phone": "010-3526-9120",
-      "homepage": "http://www.mtrailrun.kr/",
-      "detail_no": "41744",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41744",
-      "region": "전남",
-      "reg_period": "2026년7월28일~2026년9월18일",
-      "reg_start": "2026-07-28",
-      "reg_end": "2026-09-18",
-      "start_time": "09:00",
-      "description": "수천만 년 전 백악기 공룡들의 숨결이 그대로 남아있는 공룡 발자국 화석지, 다도해의 푸른 절경을 품은 해안 트레킹 코스, 자연과 문화가 어우러진 천혜의 섬 낭도를 한바퀴 도는 힐링 트레일 런",
       "added_at": "2026-09-05"
     },
     {
