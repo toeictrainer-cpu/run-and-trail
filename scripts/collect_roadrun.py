@@ -54,12 +54,15 @@ def parse_races(html: str, base_year: int) -> list[dict]:
             continue
 
         # 1열: 날짜 (예: "7/1 (수)") — 연도가 없어서 월이 줄어들면 해가 넘어간 것으로 판단
+        # 다음 해 대회는 "2027 1/1 (금)"처럼 연도가 앞에 붙어서 나온다
         date_text = tds[0].get_text(" ", strip=True)
-        m = re.match(r"(\d{1,2})/(\d{1,2})", date_text)
+        m = re.match(r"(?:(20\d\d)\s+)?(\d{1,2})/(\d{1,2})", date_text)
         if not m:
             continue
-        month, day = int(m.group(1)), int(m.group(2))
-        if prev_month is not None and month < prev_month:
+        month, day = int(m.group(2)), int(m.group(3))
+        if m.group(1):
+            year = int(m.group(1))
+        elif prev_month is not None and month < prev_month:
             year += 1
         prev_month = month
 
@@ -165,6 +168,16 @@ def main() -> None:
     races = parse_races(fetch_html(LIST_URL), base_year=date.today().year)
     if not races:
         sys.exit("파싱된 대회가 0개입니다. 페이지 구조가 바뀌었는지 확인하세요.")
+
+    # 기본 목록은 올해 남은 대회만 보여주므로 내년 대회는 연도 지정해서 따로 가져온다
+    next_year = date.today().year + 1
+    seen_ids = {r["id"] for r in races}
+    r = subprocess.run(["curl", "-sk", "--max-time", "40", "-d", f"syear_key={next_year}", LIST_URL],
+                       capture_output=True, check=True)
+    upcoming = [x for x in parse_races(r.stdout.decode("euc-kr", errors="replace"), base_year=next_year)
+                if x["id"] not in seen_ids]
+    print(f"  {next_year}년 대회 {len(upcoming)}개 추가")
+    races += upcoming
 
     need_detail = [r for r in races
                    if r["detail_no"] and not all(k in existing.get(r["id"], {}) for k in DETAIL_FIELDS)]

@@ -1,0 +1,5110 @@
+{
+  "year": 2027,
+  "built_at": "2026-12-08",
+  "items": [
+    {
+      "date": "2027-01-01",
+      "name": "2027 제11회 새해일출런",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "2026 산방산 임도런",
+      "region": "",
+      "events": "35K, 25K, 15K",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "제19회 전국새해알몸마라톤",
+      "region": "대구",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "2026 전마협 새해 맞이 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+      "region": "",
+      "events": "팀마라톤1500K",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "2027 서울 불암산트레일",
+      "region": "서울",
+      "events": "12km",
+      "kind": "트레일",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "2026 MIZUNO FESTA (2일)",
+      "region": "",
+      "events": "트라이얼체험",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "2027 전마협 새해 동계 마라톤",
+      "region": "충남",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "제19회 제천의림지삼한초록길 알몸마라톤",
+      "region": "충북",
+      "events": "7km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "제21회 여수해양마라톤",
+      "region": "전남",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "제18회 의림지삼한초록길알몸마라톤",
+      "region": "",
+      "events": "7km 코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-17",
+      "name": "2026 코리아 스노우 트레일",
+      "region": "",
+      "events": "30k,13k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-22",
+      "name": "2026 전마협 제주 4Full 마라톤",
+      "region": "",
+      "events": "풀",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-23",
+      "name": "2027 북극곰 마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-23",
+      "name": "2026 똥바람 알통구보대회",
+      "region": "",
+      "events": "6.32km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-24",
+      "name": "스노우 트레일 런 태백 2027",
+      "region": "강원",
+      "events": "17k,30k",
+      "kind": "트레일",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-24",
+      "name": "2026 전마협 제주 10km 마라톤",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-24",
+      "name": "제2회 한강 서울 하프 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-30",
+      "name": "2027 동계훈련마라톤대회",
+      "region": "경기",
+      "events": "하프,10km,32km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-30",
+      "name": "대관령시리즈 겨울편 트레일런&트레킹",
+      "region": "강원",
+      "events": "10km,5km,600m,1.2km",
+      "kind": "트레일",
+      "status": "open"
+    },
+    {
+      "date": "2027-01-30",
+      "name": "2026 인사이더런 W(2일간)",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-30",
+      "name": "2026 화성 궁평항 동계 훈련 마라톤",
+      "region": "",
+      "events": "하프,10km,32km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-01-31",
+      "name": "2027 평창 대관령 알몸마라톤",
+      "region": "강원",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "2026 네버스탑: 1,000K 돌파 팀마라톤",
+      "region": "",
+      "events": "1,000km 팀마라톤",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "2026 전마협 별들의전쟁&꽃들의전쟁 클럽대항",
+      "region": "",
+      "events": "20km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "제3회 산들소리향기마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-13",
+      "name": "2027 전마협 고흥 누리호 마라톤대회",
+      "region": "전남",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-14",
+      "name": "2027 초코런",
+      "region": "서울",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-17",
+      "name": "2026 순천만국가정원 윷놀이런",
+      "region": "",
+      "events": "10km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "2027 낭만러너마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km,32 km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "2027 전마협 청주 무심천 노을 마라톤",
+      "region": "충북",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤",
+      "region": "충북",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "제23회 밀양아리랑마라톤",
+      "region": "경남",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "2026 청춘릴레이 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "2026전마협 청주 무심천 투데이 마라톤(토)",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "제7회 휴먼레이스(취소)",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "희망드림 제23회 동계 국제 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,32.195km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-21",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤",
+      "region": "충북",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-21",
+      "name": "2026 챌린지 레이스",
+      "region": "",
+      "events": "풀,하프,10km,32km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-21",
+      "name": "2026전마협 청주 무심천 투데이 마라톤(일)",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-21",
+      "name": "엘리트x마스터즈2026제주MBC국제평화마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-26",
+      "name": "0",
+      "region": "",
+      "events": "19K",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "런텐 세종 전국 10K 대회",
+      "region": "세종",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "희망드림 제24회 동계 국제마라톤대회",
+      "region": "서울",
+      "events": "하프,10km,5km,32km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "2026 보스턴 영웅 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "JUST RUN10 전국 10K 러닝 대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2027 고구려마라톤",
+      "region": "서울",
+      "events": "풀,하프,10km,32km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2027 정읍동학마라톤",
+      "region": "전북",
+      "events": "풀,10km,5km,30km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "전북특별자치도 3.1절 마라톤",
+      "region": "전북",
+      "events": "하프,10km,5km,31km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "제11회 산불조심한국 서울마라톤",
+      "region": "서울",
+      "events": "풀,하프,10km,6km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2026 3.1절기념 제27회 건강달리기",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2026 구미 박정희 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2026 환경사랑부산 K-런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2027 경기수원국제하프마라톤",
+      "region": "경기",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "2027 대구마라톤",
+      "region": "대구",
+      "events": "풀,10km,5km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "3.1절 107주년 기념 단축 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,커플런,가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "삼일절 컴포트 선언 러닝",
+      "region": "",
+      "events": "19.19km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "제13회 안중근 평화 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "제61회 광주일보 3.1절 전국마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "2027 머니투데이방송 삼일절 마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "2026 Run your way HALF",
+      "region": "",
+      "events": "하프",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "제21회 부산 비치울트라 마라톤 대회",
+      "region": "",
+      "events": "50km,100km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "제2회 서울경기육상연합 하프 마라톤 대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "제4회 코리아오픈 레이스",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2027 무주 반딧불 하프 마라톤",
+      "region": "전북",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2027 부천국제10km로드레이스",
+      "region": "경기",
+      "events": "10km,3.5km 건강달리기",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "제15회 안중근 평화 마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2026 MBN 블루레이스 거제",
+      "region": "",
+      "events": "하프,10km,4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2026 고양특례시 하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2026 예천군민 마스터즈",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "2026 전국민 러닝크루 패밀리 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "제16회 여의도 벚꽃 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "2027 금산 인삼 웰빙 마라톤대회",
+      "region": "충남",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "제21회 창녕부곡온천마라톤",
+      "region": "경남",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "2027 부산다대포마라톤",
+      "region": "부산",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "제15회 산불예방 남산 우정마라톤",
+      "region": "서울",
+      "events": "15km,8km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "제28회 이천 도자기 마라톤",
+      "region": "경기",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "제2회 청춘레이스",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "2027성주참외전국마라톤",
+      "region": "경북",
+      "events": "추후안내",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2026 JUST RUN10 청주",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2026 남해트레일레이스",
+      "region": "",
+      "events": "40K,28K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2026 내포마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2026 제6회 버킷런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2026 지리산봄꽃레이스",
+      "region": "",
+      "events": "24km,13km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "2027 제11회 포항철강마라톤",
+      "region": "경북",
+      "events": "10km,5km,5km 학생",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "2026 HEAT & RUN",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "2026 산불조심한국남산우정마라톤",
+      "region": "",
+      "events": "16km,8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "2027 서울마라톤",
+      "region": "서울",
+      "events": "풀,10km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "2027 아산희망나눔 마라톤",
+      "region": "충남",
+      "events": "10km,5km,걷기",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "시흥시 육상연맹 회장배 갯골마라톤",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "제24회 성우하이텍배 KNN환경마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "제26회 인천국제하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "제3회 불패 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제12회 김대중 평화 마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제2회 입춘대길 춘천소양강마라톤",
+      "region": "강원",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "2026 봄바람 유러닝페스타",
+      "region": "",
+      "events": "하프,10km,하프 7인 단체전 (여성1인필수포함)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "2026 서울 유아차 런",
+      "region": "",
+      "events": "8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "2026 여수 영취산 진달래 트레일레이스",
+      "region": "",
+      "events": "10km,12km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "2026 제3회 구리시 걷기&트레일런",
+      "region": "",
+      "events": "10km,5km,망우산둘레길 걷기 6.4km,망우산둘레길 트레일런 9km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "2026 팀 K리그 런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제23회 태화강 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제24회 태화강 국제 마라톤",
+      "region": "울산",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제2회 의성마늘마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제3회 Night Run&Walk in 밀양",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-27",
+      "name": "제42회 코오롱구간마라톤대회",
+      "region": "",
+      "events": "구간마라톤",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제26회 합천벚꽃마라톤",
+      "region": "경남",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제3회 영광광풍마라톤",
+      "region": "전남",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "2026 서울 K-마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "2026 성북사랑 전국 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "2026 은평 불광천벚꽃마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "2026년 안양천 벚꽃 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제14회 김포한강마라톤",
+      "region": "",
+      "events": "풀,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제20회 정남진장흥 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제2회 한강 벚꽃 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "제34회 315마라톤",
+      "region": "경남",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "청라 하늘대교마라톤 2026",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-02",
+      "name": "2026 장수트레일레이스 Spring",
+      "region": "",
+      "events": "70K, 38K-P, 20K,VT, 5K, KIDS",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "장수트레일레이스 Spring 노스페이스",
+      "region": "전북",
+      "events": "JTR 70,JTR 38P",
+      "kind": "트레일",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "2026 글로컬 건양대학교 K-국방 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "2026 왕인의 봄 영암벚꽃마라톤",
+      "region": "",
+      "events": "10km,5km,5km 걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "버닝런 2027",
+      "region": "서울",
+      "events": "10km,5km,7km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "오크밸리 힐스 나이트 레이스",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "제17회 대한경제마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "제25회 제주 국제울트라마라톤",
+      "region": "",
+      "events": "200km,100km50km,trail 80,60km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "제33회 경주벚꽃마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2027 영주소백산마라톤",
+      "region": "경북",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 THE RACE SEOUL 21K",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 군산새만금마라톤",
+      "region": "",
+      "events": "풀,10km,5km,Half & Half",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 무해런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 제3회 서울봄꽃레이스",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 진주남강 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "2026 튼튼이 마라톤",
+      "region": "",
+      "events": "10km,5km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "국립창원대학교와 MBC경남 제2회 벚꽃마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "제12회 나주영산강마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "제13회 GIVE N RACE",
+      "region": "",
+      "events": "10km,8Km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "제1회 전남대 5·18 캠퍼스 마라톤",
+      "region": "",
+      "events": "10km,5.18km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "제22회 예산윤봉길 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "2026 MBN 선셋마라톤 영종",
+      "region": "",
+      "events": "하프,10km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "2026 서울클린뷰티런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "대청호 벚꽃길 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "제15회 양천마라톤",
+      "region": "",
+      "events": "하프,10km,5km,5km가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "제15회 행복한가게마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "제16회 양천마라톤대회",
+      "region": "서울",
+      "events": "하프,10km,5km,패밀리런",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-04-10",
+      "name": "제22회 청남대울트라 마라톤",
+      "region": "",
+      "events": "100km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "2027 인천k-마라톤",
+      "region": "인천",
+      "events": "풀,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "2026 안양천 벚꽃 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "2026 하남육연 회장기 벚꽃 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "산이정원패밀리ESG RECE STEP1",
+      "region": "",
+      "events": "10km,2km 걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "제15회 MBC섬진강꽃길마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "제19회 영남일보 국제 하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "제22회 창원야철마라톤",
+      "region": "",
+      "events": "10km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "제3회 가든파이브 라이프 레이스",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "제3회 해평 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-16",
+      "name": "제11회 서울트레일런",
+      "region": "",
+      "events": "109.50.30.20.15",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "제6회 산악울트라 UTMB,ITRA",
+      "region": "서울",
+      "events": "90km,38km",
+      "kind": "울트라",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "2026 JUST RUN10 성남 10K 러닝",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "KOLON TRAIL RUN 2026",
+      "region": "",
+      "events": "35k(싱글,듀오),15k, 1.5k(버티컬레이스)",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "꿈나무에게 희망을 마라톤 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "제23회 춘천호반마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "제3회 아산신정호 트레일런100k",
+      "region": "",
+      "events": "100km,60km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "키움런 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2027 나눔 레이스 인 용인",
+      "region": "경기",
+      "events": "10km,5km,15km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제4회 무등산더블하트국제트레일런",
+      "region": "광주",
+      "events": "16km/36km,51.8km",
+      "kind": "트레일",
+      "status": "open"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2026 DMZ평화마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2026 SKYRUN",
+      "region": "",
+      "events": "123층, 총 2,917개의 계단",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2026 THE RACE BUSAN",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2026 부안해변마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "2026 코리아 k건강마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제 11회 기적의마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제11회 동작구청장배 마라톤",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제20회 2026 단양팔경마라톤",
+      "region": "",
+      "events": "하프,10km,5km,3km(초등)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제21회 세종특별자치시 전국복사꽃 마라톤",
+      "region": "",
+      "events": "10km,5km,학생부5km 초등부,학생부5km중.고등부",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제23회 호남마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제24회 경기마라톤대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제24회 울산커플마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제2회 마포 서윤복 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "제9회 오션뷰 기장바다마라톤",
+      "region": "부산",
+      "events": "하프,10km,3km 슬로우조깅",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-04-23",
+      "name": "제17회 성지순례222KM울트라마라톤",
+      "region": "",
+      "events": "101KM,222KM",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "2026 GIVE RUN IN NAJU",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "2027 강릉 옥계헌화로11k RUN",
+      "region": "강원",
+      "events": "11k-개인,11k-커플런(2인-남,여)",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "제30회 삼척 황영조 국제 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "2026 서울하프마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "2026 송도 WALK & RUN",
+      "region": "",
+      "events": "하프,10km,5km,트레일런18km,WALK5,10,20km댕댕런3km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "2027 통일기원포항마라톤",
+      "region": "경북",
+      "events": "하프,10km,5km,장애인5km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "속리산 문장대 Trail running",
+      "region": "",
+      "events": "12km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "제14회 광명육상연맹회장배 건강달리기",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "제20회 반기문마라톤",
+      "region": "",
+      "events": "풀,하프,10km,4.2km코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "제24회 통일기원 포항해변마라톤",
+      "region": "",
+      "events": "하프,10km,5km,장애인5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "제2회 홍천트레일런",
+      "region": "",
+      "events": "10km,21k,30k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "제4회 아산 이순신 백의종군길 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "패밀리 런  페스타(연기/통합)",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "2026 JUST RUN10 남양주",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "2026 구례 지리산봄길 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "2026 서울 라이프마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "제21회 보성 녹차 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "제26회 5.18마라톤대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "제26회 여성마라톤",
+      "region": "",
+      "events": "10km,5km,3km걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "제3회 남해다랑논마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "2026 굽네 오븐런 마라톤대회",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "2026 전국의병 마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "KB스타런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "제24회 불.수.사.도.북 UTMB",
+      "region": "",
+      "events": "풀,13km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-02",
+      "name": "하트시그널 러닝 페스타",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-04",
+      "name": "제27회 화성효마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "2026 BUSAN 50K",
+      "region": "",
+      "events": "50K, 37K, 24K,12K",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "2026 나는 솔로런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "2026 제23회 보령머드임해마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "제19회 대전 한밭울트라마라톤",
+      "region": "",
+      "events": "100km,50km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "제23회 전기사랑마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-08",
+      "name": "커피 빵빵런2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "2026 가정의달 하하호호마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "2026 무의도구석구석 국제트레일런",
+      "region": "",
+      "events": "트레일런 12km,트레일런 25km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "2026 선양마사이 마라톤",
+      "region": "",
+      "events": "13km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "2026 용인마라톤",
+      "region": "",
+      "events": "10km,5km,가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "윙스 포 라이프 월드런 2026",
+      "region": "",
+      "events": "기부 마라톤,추격 레이스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-09",
+      "name": "제22회 3대하천마라톤",
+      "region": "",
+      "events": "하프,10km,5km,가족코스(5km)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 JUST RUN10 양산",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 서울신문 하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 서천한산모시마라톤",
+      "region": "",
+      "events": "10km,5km,5km 가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 옥스팜 트레일워커",
+      "region": "",
+      "events": "100km,50km,25km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 제 1회 경기신문 씨사이드 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "2026 철강마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "RUN 518 도청가는길",
+      "region": "",
+      "events": "5.18km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "시골스런 - 양주 꿀런",
+      "region": "",
+      "events": "5km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "오클리 커뮤니티 러닝 with 스타벅스",
+      "region": "",
+      "events": "8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "유플러스와 함께하는 레고랜드런",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-15",
+      "name": "제4회 서울한강울트라마라톤",
+      "region": "",
+      "events": "100km,50km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "제39회지리산UTMB INDEX/ITRA국제",
+      "region": "전남",
+      "events": "48km,40km,34km,21km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "2026 GOLD RUSH RACE",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "2026 THE RACE DAEJEON 10K",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "2026 식품안전 마라톤",
+      "region": "",
+      "events": "하프,10km,4km (이벤트 코스)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "2026 인천시육상연맹배 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-16",
+      "name": "소아암환우돕기 제24회 서울시민마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km,3km걷기",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "2027 금강울트라마라톤",
+      "region": "세종",
+      "events": "100km,50km",
+      "kind": "울트라",
+      "status": "open"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "2026 분노의질주런 용인스피드웨이",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "2026 세이브더칠드런 국제어린이마라톤(나주)",
+      "region": "",
+      "events": "약 4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "2026 안양천 장미꽃 축제 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "2026 한화생명 시그니처 63 RUN",
+      "region": "",
+      "events": "63빌딩",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "hy하루야채와 함께하는 하루런 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "달려용,인 RUN FESTA",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "제1회 회동호 트레일런",
+      "region": "",
+      "events": "25km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-22",
+      "name": "제31회 바다의 날 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-23",
+      "name": "제4회 마스터즈 하프 마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-05-23",
+      "name": "제37회 지리산 화대종주UTMB",
+      "region": "",
+      "events": "48km,40km,34km,21km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-23",
+      "name": "희망드림 제24회 새벽강변 국제마라톤",
+      "region": "서울",
+      "events": "하프,10km,5km,3km가족런",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 JUST RUN10 대구 10k 러닝",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 강남 하프레이스",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 부천의장배 20km릴레이마라톤",
+      "region": "",
+      "events": "20km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 삼삼트레일런",
+      "region": "",
+      "events": "36Km,16Km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 야반도주 in Busan",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "2026 지구런 : 더 아시안 하이웨이",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "6.10만세운동 무료 걷기대회(상품권 증정)",
+      "region": "",
+      "events": "6.1km내외",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "서울유아차레이스 with 신한 20+ 뛰어요",
+      "region": "",
+      "events": "5km,걷기,달리기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "제13회 거제100K",
+      "region": "",
+      "events": "100km,62K, 37K, 27K,15K",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "제18회 여명국제마라톤",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "제1회 광주대학교 수직마라톤",
+      "region": "",
+      "events": "2.1km+21floors",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "제2회 한밭 런앤워크",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-29",
+      "name": "제주 김녕 빵빵런 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "2026 THE RACE GWANGJU 10K",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "2026 고래마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "2026년 독도수호를 위한 동호인마라톤",
+      "region": "",
+      "events": "하프,10km,28km 혼성릴레이",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "2027 백양산 숲길건강달리기",
+      "region": "부산",
+      "events": "하프,10km,6km",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "전마협 창단25주년기념 2026금산월드런마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "제22회 영등포구연맹회장배 육상대회 (마감)",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "제4회 여의도 밤섬 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-04",
+      "name": "2026 물사랑 낙동강 200km울트라마라톤",
+      "region": "",
+      "events": "100km,200km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 도시가스 트레일 온 런 강원",
+      "region": "",
+      "events": "트레일러닝(4.4K, 12K, 24K)",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 명품-FAAB 한강 브릿지런",
+      "region": "",
+      "events": "60km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 백산수 심심런",
+      "region": "",
+      "events": "10km,5km,3km코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 춘천봄내마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 푸른하늘런",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "2026 한라산 트레일러닝",
+      "region": "",
+      "events": "100km,100마일,50km,36km, 10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "NAMHAE 250K - RUN TO SEA",
+      "region": "",
+      "events": "10km,20km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "제28회 양평이봉주마라톤",
+      "region": "",
+      "events": "하프,10km,4km,10km 커플런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-05",
+      "name": "제9회남한산성 TRAILRUNNING",
+      "region": "",
+      "events": "15km,8km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "2026 THE RACE DAEGU 10K",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "2026 iM뱅크 코리아 오픈 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "2026 마인드마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "제11회 너릿재마라톤",
+      "region": "",
+      "events": "8km,16km,24km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "제30회 제주관광마라톤 축제",
+      "region": "",
+      "events": "풀,하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "2026 JUST RUN10 대전 대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "2026 성남마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "2026 제23회 빛고을 울트라마라톤",
+      "region": "",
+      "events": "100km,50km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "2026 지중해마을 마라톤",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "2026 컬처런",
+      "region": "",
+      "events": "하프,10km,커플런,가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "제12회 시각장애인과 함께하는 어울림 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "제1회 모두런",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-12",
+      "name": "제5회 무등산무돌길완주대회",
+      "region": "",
+      "events": "51.8km, 5인계주,43km,33km,23km,13km,5.18km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "제23회 영덕해변전국마라톤",
+      "region": "경북",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "2026 김해숲길마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "2026 제21회 울릉도전국마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "전마협창단25주년 2026 대전월드런마라톤축제",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "제21회 광진구연맹회장배 육상대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-13",
+      "name": "제22회 인천광역시장기 건강달리기",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-19",
+      "name": "2026 웰메이드런",
+      "region": "",
+      "events": "하프,10km,5km,하프 7인1조 단체전,10k 커플런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-19",
+      "name": "경주 남산트레일런",
+      "region": "",
+      "events": "15km,10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-19",
+      "name": "제16회 국민행복마라톤",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-19",
+      "name": "제25회 충주마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-19",
+      "name": "제2회 희망 서울 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "2026 람사르습지 밤섬런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "2026 보은 속리산 말티재 힐링 알몸 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "2026 참행복나눔 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "SPINDLE TRAIL RUN 2026",
+      "region": "",
+      "events": "12K,20K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "소백산 죽령 TrailRunnig",
+      "region": "",
+      "events": "22km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-20",
+      "name": "월리를 찾아라런 in 서울 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "2026 순천 치유 미식 트레일런",
+      "region": "",
+      "events": "14km,7km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "2026 전마협 10km 연대별 최강전",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "2026 큰별 하프 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "2026 서울런",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "2026 울산남구청장배 육상대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "2026 전국블루베리마라톤축제",
+      "region": "",
+      "events": "10km,5km,5km가족부(2인1조),10km 단체전(3인1조)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "THE PACER SERIES",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "송도 이봉주 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "제1회 리프레시런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-06-27",
+      "name": "제20회 강북구청장배 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-03",
+      "name": "2026 전마협 하계 무료 훈련 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-03",
+      "name": "IRON RUN 2026",
+      "region": "",
+      "events": "15.38km,7.87km / 3.8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-04",
+      "name": "제10회 노원구청장배 겸 회장배마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-04",
+      "name": "제8회안산인왕산북악산TRAILRUN",
+      "region": "",
+      "events": "11km,11km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-10",
+      "name": "2026 전마협 무주 풀코스 마라톤",
+      "region": "",
+      "events": "풀,4km / 8km / 12km / 24km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-11",
+      "name": "2026 광제산 트레일 런",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-11",
+      "name": "2026 울릉도 국제 트레일러닝",
+      "region": "",
+      "events": "40km,27km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-17",
+      "name": "2026 전마협 청주 무료 초청 훈련 마라톤",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-17",
+      "name": "2026 코리아 나이트 런 태백",
+      "region": "",
+      "events": "28K, 17K, 7K",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-17",
+      "name": "제2회 울릉나이트런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-18",
+      "name": "2026 청계산.인릉산 TrailRunn",
+      "region": "",
+      "events": "하프,12km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-18",
+      "name": "2027 쿨밸리트레일레이스",
+      "region": "전북",
+      "events": "18km",
+      "kind": "트레일",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-07-18",
+      "name": "제16회 태종대혹서기전국마라톤",
+      "region": "",
+      "events": "하프,10km,7km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-24",
+      "name": "순천만국가정원 챌린지가든런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-07-31",
+      "name": "2026 인사이더런 S",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-07",
+      "name": "2026 양산 어필(up-hill) 레이스",
+      "region": "",
+      "events": "1.7Km,1.7Km+2Km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-07",
+      "name": "제1회 테마임도  트레일런",
+      "region": "",
+      "events": "50km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "2026 INCHEON NIGHT RACE",
+      "region": "",
+      "events": "8.15km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "2026 안양천 달빛 나이트런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "2026 전마협 광복절 무료 초청 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "2027 장수 나이트 트레일",
+      "region": "전북",
+      "events": "38K,14K",
+      "kind": "트레일",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-08-14",
+      "name": "영남알프스9봉 트레일 레이스",
+      "region": "",
+      "events": "9봉 87k,5봉 45k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+      "region": "전남",
+      "events": "48km,40km,34km,21km",
+      "kind": "마라톤",
+      "status": "open"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "2026Happy700평창대관령전국하프마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-22",
+      "name": "2026 교룡산성 백야드",
+      "region": "",
+      "events": "1회전 7K,6회전 42K",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-22",
+      "name": "2026 금수산트레일러닝대회",
+      "region": "",
+      "events": "22km,13km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-22",
+      "name": "2026대구세계마스터즈 10km대회",
+      "region": "",
+      "events": "10km, 35세이상일반인,3000명",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "2026 단양달빛레이스",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "2026 전마협 증평 무료 마라톤",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-28",
+      "name": "백범김구선생 탄생150주년기념 손기정하천마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-29",
+      "name": "2026대구세계마스터즈 하프마라톤대회",
+      "region": "",
+      "events": "하프,35세이상일반인,5000명",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-29",
+      "name": "제16회 성북구청장배육상대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-08-29",
+      "name": "제3회 GO대관령 국제 트레일런",
+      "region": "",
+      "events": "10km,20.18km,44km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "2026 다이나핏 태백 트레일",
+      "region": "",
+      "events": "50k,32k-T, 32k-U,24k, 15k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "2026 하반기 JUST RUN10 세종",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "제12회 I LOVE 방송대 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "제20회 순천만울트라마라톤대회",
+      "region": "",
+      "events": "100km",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "제23회 철원DMZ국제평화마라톤",
+      "region": "",
+      "events": "풀,하프,10km,걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-04",
+      "name": "제2회 2026 Vrun",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "2026 YTN 서울투어마라톤",
+      "region": "",
+      "events": "하프,11km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "2026 봉화송이 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "2026 샌드런 IN 영덕",
+      "region": "",
+      "events": "4km, 8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "2026 전마협회장배 청주마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "제11회 김대중 평화 마라톤 대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "제24회 청광종주TRAILRUNNING",
+      "region": "",
+      "events": "26km,14km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-05",
+      "name": "제9회 인천 서구청장배 단축마라톤",
+      "region": "",
+      "events": "10km,4.3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "2026 굿네이버스 레이스",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "2026 나이트런 플러스 청주",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "2026 양양 강변 전국 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "2026 여수 백리섬섬트레일런",
+      "region": "",
+      "events": "40K, 27K, 16K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "2026 장수 레드푸드레이스",
+      "region": "",
+      "events": "10km,5km,16Km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "비포 선라이즈 슬로우 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "빵트레일런 2026",
+      "region": "",
+      "events": "10km,30K,20K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "서울올림픽기념 88RUN",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "제 6회 계란 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "제2회 초록우산 런웨이 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,3km 걷기,3km 걷기(어린이)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "제2회 화이트런 생리대 기부마라톤",
+      "region": "",
+      "events": "10km,5km,걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-11",
+      "name": "히어로 레이스 l 2026 에너지 히어로 레이",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "2026 런서울런",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "2026 울진금강송힐링마라톤",
+      "region": "",
+      "events": "하프,10km,5km,7인1팀단체전,가족4인단체전",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "2026 히어로레이스",
+      "region": "",
+      "events": "15km,7.5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "2026포항이차전지전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "달리는 세상 10km 런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "제14회설악산공룡능선UTMB",
+      "region": "",
+      "events": "27km,22km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "제16회 스마일 런 페스티벌",
+      "region": "",
+      "events": "하프,10km,5km,걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "제19회 구로구청장배 안양천 단풍마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-12",
+      "name": "제26회 강화해변마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 JUST RUN10 김해 대동",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 금산인삼축제 마라톤",
+      "region": "",
+      "events": "하프,10km,4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 무한도전 Run in 경주",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 사찰런",
+      "region": "",
+      "events": "6.3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 안양천 하프 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 장수트레일레이스 Fall",
+      "region": "",
+      "events": "100km,JTR Miler,JTR 40J",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "2026 청년의날 남동런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "시포레 RUN & FIT with 디스커버리",
+      "region": "",
+      "events": "10km,+운동 프로그램",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "제18회 사이버 영토 수호 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,걷기3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "제2회 경기신문 씨사이드 마라톤(대회취소)",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-18",
+      "name": "제4회 문경 오미자런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 공주마라톤",
+      "region": "",
+      "events": "풀,하프,10km,32km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 동대문마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 안산마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 울산남구육상연맹 회장배 단축마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 인천송도국제하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026 한돈런",
+      "region": "",
+      "events": "10km,6km코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "2026(20회) 선사마라톤 축제",
+      "region": "",
+      "events": "하프,10km,5km,5km 걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "제19회 가평자라섬 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km,10Km커플런,5Km 가족런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-19",
+      "name": "제2회 마포구청장배 마라톤 대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-09-25",
+      "name": "장수트레일레이스 Fall with 노스페이스",
+      "region": "전북",
+      "events": "100km,JTR Miler,JTR 40J",
+      "kind": "트레일",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-09-26",
+      "name": "2027 제3회 이순신트레일런",
+      "region": "충남",
+      "events": "60km,46, 30km",
+      "kind": "트레일",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 서산 코스모스 황금들녘 마라톤 대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 완주트레일런",
+      "region": "",
+      "events": "36K,22K,7K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 이일선마라톤",
+      "region": "",
+      "events": "10km,4.4km걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 천사데이기념 동두천천사마라톤",
+      "region": "",
+      "events": "10km,5km,걷기 2Km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 춘천연합마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "2026 하반기 JUST RUN10 청주",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "제 2회 아산이순신 트레일",
+      "region": "",
+      "events": "60km,46km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "제25회 김제새만금 지평선 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "2026 Run Your Way Seoul 10K",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "2026 안동마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "2026 파주북시티마라톤",
+      "region": "",
+      "events": "10km,5km,3Km(거북이마라톤)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "2026 홍천사랑마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "S-OIL과 함께하는 감동의 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "제14회 광명시장배건강달리기",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "제20회 달서하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "제23회 경남마라톤",
+      "region": "",
+      "events": "10km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "2026 서울오픈마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "2026 양주 천일홍 가을 페스타 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "2026 한경서울마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "런센스 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "제12회 시흥시 전국하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "제23회 강남국제평화마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "2026 고흥우주항공배 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "2026 한글런",
+      "region": "",
+      "events": "5.15km,10.9km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "WYD와 함께하는 생명사랑 마라톤/걷기 대회",
+      "region": "",
+      "events": "10km,5km,5km 걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "제11회 수퍼블루마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-08",
+      "name": "제26회 홍성마라톤",
+      "region": "",
+      "events": "하프,10km,5km,10km 단체런(5인)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "2026 경포마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "2026 연수 꿈이음길 러닝대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "2026 하트런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제3회 성동구연맹회장기 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제3회서울트레일런 대회",
+      "region": "",
+      "events": "37: 20:11",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제4회 강서허준런(RUN)",
+      "region": "",
+      "events": "10km,5km,3km 패밀리런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제5회 구미시장배 금오산트레일 레이스",
+      "region": "",
+      "events": "10km,18k, 23k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제5회 무등산지오마라톤",
+      "region": "",
+      "events": "하프,10km,5km,30km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제7회 천안삼거리 흥타령울트라마라톤",
+      "region": "충남",
+      "events": "100km,60km",
+      "kind": "울트라",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "제주풍차런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "진안트레일레이스",
+      "region": "",
+      "events": "16km,6km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "충주 앙성 비내길 마라톤 대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "카카오프렌즈런 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 MBN 전국 나주 마라톤대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 당진황금들녘 건강마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 문경 오미자 하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 서울레이스",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 울산마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 인천로봇랜드 퓨처런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 천안 이봉주 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 평택항마라톤[마감]",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "2026 핑크런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "83타워 업힐런",
+      "region": "",
+      "events": "업힐코스,수직계단코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "독립유공자후손 기부마라톤 2026대학생RUN",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "제10회 가을철 산불조심마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km,31km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "제22회  금천구청장배 건강달리기",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "제6회 영등포구청장배 육상대회 (마감)",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "함께런 러닝 페스티벌",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 U+ 119 메모리얼런",
+      "region": "",
+      "events": "5km,11.9km 코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 경주마라톤",
+      "region": "",
+      "events": "풀,하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 경청마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 굿네이버스 레이스 광주",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 대전 Dtrail 레이스",
+      "region": "",
+      "events": "50km,25km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 억새노을마라톤대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 원주 바람길숲 기부런",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 의정부시 물길마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 전남광주통합특별시 남구청장배 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2026 정선동강 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,커플런 5km,가족런 5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "2027 경포마라톤대회",
+      "region": "강원",
+      "events": "하프,10km,하프단체전",
+      "kind": "마라톤",
+      "status": "confirmed"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "제24회 청원생명쌀대청호마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "제2회 10.19 평화마라톤",
+      "region": "",
+      "events": "5km,10.19",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-16",
+      "name": "제7회 충청남도 태안 전국어울림마라톤",
+      "region": "",
+      "events": "하프,10km,5km,장애인부",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "2026 아시아 오픈 마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "2026 하남시 시장기 당정마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "그린스텝 2026",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "제19회 중랑구청장배 장미 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "제22회 대구 북구사랑 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "제23회 여주 세종대왕 마라톤",
+      "region": "",
+      "events": "하프,10km,4km,1km(휠체어)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "제25회 대청호마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-17",
+      "name": "제28회 창원 시민건강달리기",
+      "region": "",
+      "events": "6km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 경기옛길 함께RUN",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 뉴시스 바다마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 담양 트레일런 데이브레이크",
+      "region": "",
+      "events": "29km,9km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 무쓰런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 서울 펫림픽 & 런 위드 고",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 익산 기부런",
+      "region": "",
+      "events": "10km,6.4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "2026 제3회 감성런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "Freedom Walk & Run",
+      "region": "",
+      "events": "6km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "RUN&MUSIC FESTIVAL in 안동",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "TOUR 5K & Beach Ploggin망상",
+      "region": "",
+      "events": "5km,2K 플로깅",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "네이버웍스와 함께하는 SEJONG RUN 26",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-23",
+      "name": "불닭 버닝 트레일런",
+      "region": "",
+      "events": "5km,23K,13K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "2026 광명평화마라톤",
+      "region": "",
+      "events": "하프,10km,5km,가족런 2~5인,5km 커플런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "2026 부산바다마라톤",
+      "region": "",
+      "events": "10km,5km,15km코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "2026 청송사과트레일런",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "2026 춘천마라톤",
+      "region": "",
+      "events": "풀,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "K-RUN 챌린지",
+      "region": "",
+      "events": "하프,10km,5km,마니아",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "울산 런 페스타 (U-RUN)",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "제14회 정서진아라뱃길 전국마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-24",
+      "name": "제19회 청도반시 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5.9km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "2026 당진원런 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "2026 오티즘 레이스",
+      "region": "",
+      "events": "하프,10km,4.2km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "2026 태종대 BEAT ON 좀비레이스",
+      "region": "",
+      "events": "4km 코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "런텐 12차 레이스 JUST RUN10 포천",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "마블런 2026",
+      "region": "",
+      "events": "10km,5km,2.3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "제21회 사천노을 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "제2회 성남YMCA 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-30",
+      "name": "제7회 중소기업 인 기살리기 마라톤 대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "2026 jtbc 마라톤",
+      "region": "",
+      "events": "풀,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "2026 김천전국마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "2026 무안 해안 노을길 걷기 및 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "26서울동행마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "JUSTICE RUN SEOCHO 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "제21회 울산인권마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-10-31",
+      "name": "제2회 대전 신채호 마라톤",
+      "region": "",
+      "events": "하프,10km,5km,패밀리런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-05",
+      "name": "제40회 서봉기단축마라톤",
+      "region": "",
+      "events": "10km,10km, 개인,단체전,지역학생대회",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "2026 EGG RUN",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "2026 문경 레전드 트레일 백두대간",
+      "region": "",
+      "events": "50k, 34k, 21k",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "2026 여수 일레븐브리지마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "2026 영천댐 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "2026 해양수도 부산 런페스타",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "26 Ten Bridges Night Walk",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "GVIE RUN 2026 구미",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "SaveRace 2026",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "넥슨과 함께하는 2026 푸르메런",
+      "region": "",
+      "events": "10km,3km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "런텐 13차 레이스 JUST RUN10 대전",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "제15회 부여 굿뜨래 마라톤 대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "제19회 진해마라톤",
+      "region": "",
+      "events": "5km,11.11km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "제21회 담양메타세쿼이아 마라톤",
+      "region": "",
+      "events": "5km,8km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-06",
+      "name": "평화의섬 2026 국무총리기국제생활체육구간 마라톤",
+      "region": "",
+      "events": "구간마라톤",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 경기화성 생태마라톤",
+      "region": "",
+      "events": "하프,10km,5km,5km 가족달리기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 경상북도 신도시 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 과천마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 라운드랩 RUN",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 부산 헤리티지 런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 서울구석구석 국제 트레일런",
+      "region": "",
+      "events": "트레일런 14km,트레일런 35km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 안성맞춤 전국 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 양산 배내골 애플 런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 전국사상에코마라톤",
+      "region": "",
+      "events": "10km,5km,5km 슬로조깅",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 청양군 칠갑마라톤",
+      "region": "",
+      "events": "하프,14km,7km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026 해남땅끝 전국마라톤대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "2026전국 체육회장배 안산 RUN 마라톤",
+      "region": "",
+      "events": "10km,5km,3km(학생부),5인1조(10km)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "83타워 업힐런 챌린지",
+      "region": "",
+      "events": "1.8Km+77층 계단",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "강남하프마라톤(제17회강남구청장배육상대회)",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "경주시육상연맹회장배 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제11회 송파구청장배 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제12회 아산 은행나무길 전국마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제20회 자원봉사 사랑 굿펀 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제24회 전국 나주 금성산숲길마라톤",
+      "region": "",
+      "events": "하프,6km,11km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제3회 자유민주 마라톤대회",
+      "region": "",
+      "events": "10km,6.1km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-07",
+      "name": "제5회 거제시체육회장배 거제앵산트레일레이스",
+      "region": "",
+      "events": "산악28km/17km,임도숲길 18km/10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "2026 영종 하늘길 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "2026 통큰런",
+      "region": "",
+      "events": "10km,5km,3km(가족런)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "2026 포항마라톤챔피언십",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "그 시절 스타들과 달리는 레트로 런 IN 증평",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "서울 빵빵런 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "제26회 순천 남승룡마라톤대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "제2회 안양천 단풍길 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-13",
+      "name": "제2회 한강 브릿지 런",
+      "region": "",
+      "events": "65km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 9회 서울평화마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 FILA RUN & ESPRESSO",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 MBN 서울마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 가민런 코리아",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 손기정평화마라톤",
+      "region": "",
+      "events": "풀,하프,10km,6km코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 에코나우런",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 연수구청장배 송도 WALK & RUN",
+      "region": "",
+      "events": "하프,10km,5km,WALK 5km,WALK 10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 영남일보 혁신도시 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "2026 제주감귤마라톤",
+      "region": "",
+      "events": "풀,하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "26회 창원통일마라톤",
+      "region": "",
+      "events": "5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "우리함께런 with 빗썸나눔",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제12회 창원특례시장배 광려천마라톤",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제16회 대전서구청장배 마라톤대회",
+      "region": "",
+      "events": "10km,5km,가족코스,건강코스",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제17회 행복트레일런 축제",
+      "region": "",
+      "events": "20km,10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제24회 고창고인돌마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제24회 대모산,구룡산 트레일런",
+      "region": "",
+      "events": "10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제24회 상주 곶감 마라톤 대회",
+      "region": "",
+      "events": "풀,하프,10km,4.4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제28회 부산국제마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제2회 세종특별자치시 전국 마라톤",
+      "region": "",
+      "events": "10km,5km,학생부5km 초등부,학생부5km중.고등부",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제3회 무등산더블하트국제트레일런대회 추가접수",
+      "region": "",
+      "events": "16km/36km,51.8km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "제4회 영남알프스 전국 하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "2026 GETR구미 에코 트레일레이스",
+      "region": "",
+      "events": "10km,21km,키즈레이스",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "2026 남해트레일레이스(가을)",
+      "region": "",
+      "events": "풀,30km,12km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "2026 서울 라이프마라톤(가을)",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "2026 세정 가을바람 유러닝페스타",
+      "region": "",
+      "events": "10km,5km,10k 커플런,10k 단체전(5인1조)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "2026 아식스 서울신문 고프리런",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "GIVE RUN 2026 부산",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "K-거상 트레일 러닝 대회",
+      "region": "",
+      "events": "5km,19km,27km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "런텐 14차 레이스 JUST RUN10 대구",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-20",
+      "name": "천안시장배 대한독립천안트레일런산악등반대회",
+      "region": "",
+      "events": "트레일런 14KM",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "2026 김대중마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "2026 무주반딧불평화마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "2026 서울 억새풀 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "2026 인천마라톤",
+      "region": "",
+      "events": "풀,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "2026 평화의숲 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "마르 백야드울트라6",
+      "region": "",
+      "events": "풀,하프,10km,5km,6.704km 루프",
+      "kind": "울트라",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "부산항일학생의거86주년기념 부산시민이어달리기",
+      "region": "",
+      "events": "이어달리기16키로",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "자이스 스마일 레이스",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "제19회 대구광역시장기 생활체육 육상대회",
+      "region": "",
+      "events": "10km,100m,200m",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-21",
+      "name": "제6회 고용노동부장관배 직장인마라톤대회",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-27",
+      "name": "2026 SPOTV NIGHT RUN",
+      "region": "",
+      "events": "7km코스,3.5km코스,패밀리런",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-27",
+      "name": "2026 남원 춘향 전국 마라톤대회",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-27",
+      "name": "2026 착한서구 공부방 기부앤런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-27",
+      "name": "2026 평화런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-27",
+      "name": "목욕런 2026",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "2026 새한미디어 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "2026 서울사랑마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "2026 원주 치악마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "2026 정읍공동체 프리마켓 마라톤",
+      "region": "",
+      "events": "10km,5km,5km가족부(2인1조),10km 단체전(3인1조)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "2026 천안 희망나눔 마라톤",
+      "region": "",
+      "events": "10km,5km,3.56KM 걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "가야왕도 김해 전국어울림 마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-11-28",
+      "name": "제9회 광진구청장배 육상대회",
+      "region": "",
+      "events": "10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-04",
+      "name": "2026 모악트레일런",
+      "region": "",
+      "events": "23K,10K",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-04",
+      "name": "2026 유관순 평화 마라톤",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-04",
+      "name": "2026 허그런(HUG RUN)",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-04",
+      "name": "전국마라톤협회 2026 골드런 레이스",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-04",
+      "name": "제23회 한강시민마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "2026 부산브릿지 마라톤",
+      "region": "",
+      "events": "풀,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "2026 화순고인돌마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "2026 황영조 로드레이스",
+      "region": "",
+      "events": "하프,10km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "제1회 정읍 고향사랑기부마라톤",
+      "region": "",
+      "events": "10km,5km,5km가족.커플부(2인1조),10km 단체전(3인1조)",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "제20회 양산전국하프마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-05",
+      "name": "제6회 2026 청춘런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "2026 ONE MORE RUN",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "2026 성남 헤리티지 런",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "2026 소년소녀 가장 돕기 기부런",
+      "region": "",
+      "events": "10km,5km,걷기",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
+      "region": "",
+      "events": "10km,5km,15km,28km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "2026 평창 스노우런",
+      "region": "",
+      "events": "15km,7.5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "화성레이스",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "2026 시즌마감마라톤대회",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "2026이순신런페스타",
+      "region": "",
+      "events": "6.4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "부산금정산성트레일",
+      "region": "",
+      "events": "18km,10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "제2회 일자산TRAL RUNNING",
+      "region": "",
+      "events": "8km,4km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "제36회 진주마라톤",
+      "region": "",
+      "events": "풀,하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-12",
+      "name": "제5회 밤섬 마라톤",
+      "region": "",
+      "events": "하프,10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-18",
+      "name": "2026금산 송년 무료 초청 마라톤 축제",
+      "region": "",
+      "events": "풀,10km,4km,20km",
+      "kind": "마라톤",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "경주 통포트레일",
+      "region": "",
+      "events": "18km,10km",
+      "kind": "트레일",
+      "status": "expected"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "대회취소",
+      "region": "",
+      "events": "10km,5km",
+      "kind": "마라톤",
+      "status": "expected"
+    }
+  ]
+}
