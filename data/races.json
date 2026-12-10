@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-10T03:49:50",
+  "collected_at": "2026-12-10T10:10:52",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 104,
   "races": [
@@ -917,10 +917,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42035",
       "region": "서울",
       "reg_period": "2026년12월8일~2026년1월22일",
-      "start_time": "9:00",
-      "description": "■ 대회명 : 2027 고구려마라톤\n■ 일시 : 2027년 2월 21일(일)\n■ 장소 : 서울 성북구 우이천 다목적광장 (성북구 석관동 3번지)\n■ 종목 : 풀코스, 32km, 하프코스, 10km\n■ 주최/주관 : 러너블(주)\n■ 문의 : 02-2031-1935 / runable@joins.com\n■ 홈페이지 : https://runable.me\n※ 상세 출발시간, 참가비 및 기념품 안내는 러너블 공식 홈페이지를 참고하시기 바랍니다.",
       "reg_start": "2026-12-08",
       "reg_end": "2026-01-22",
+      "start_time": "9:00",
+      "description": "■ 대회명 : 2027 고구려마라톤\n■ 일시 : 2027년 2월 21일(일)\n■ 장소 : 서울 성북구 우이천 다목적광장 (성북구 석관동 3번지)\n■ 종목 : 풀코스, 32km, 하프코스, 10km\n■ 주최/주관 : 러너블(주)\n■ 문의 : 02-2031-1935 / runable@joins.com\n■ 홈페이지 : https://runable.me\n※ 상세 출발시간, 참가비 및 기념품 안내는 러너블 공식 홈페이지를 참고하시기 바랍니다.",
       "added_at": "2026-12-10"
     },
     {
@@ -1109,7 +1109,7 @@
       "date": "2027-03-06",
       "events": "하프,10km,5km",
       "location": "신정교 하부 영롱이 억새구장",
-      "organizer": "(사)대한생활체육연맹",
+      "organizer": "(사)국민성공시대",
       "phone": "02-569-5551",
       "homepage": "http://new-spring.kr/",
       "detail_no": "42039",
@@ -1117,10 +1117,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42039",
       "region": "서울",
       "reg_period": "2026년12월9일~2027년2월28일",
-      "start_time": "09:00",
-      "description": "2027년 3월 6일(토) 아침, 겨울을 지나 새봄을 맞는 안양천에서 여러분과 출발선에 섭니다. 첫 마라톤에 도전하는 분도, 새로운 기록을 준비해 온 분도 각자의 페이스로 안양천의 봄을 느껴보시기 바랍니다.",
       "reg_start": "2026-12-09",
       "reg_end": "2027-02-28",
+      "start_time": "09:00",
+      "description": "2027년 3월 6일(토) 아침, 겨울을 지나 새봄을 맞는 안양천에서 여러분과 출발선에 섭니다. 첫 마라톤에 도전하는 분도, 새로운 기록을 준비해 온 분도 각자의 페이스로 안양천의 봄을 느껴보시기 바랍니다.",
       "added_at": "2026-12-10"
     },
     {
@@ -1577,10 +1577,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42040",
       "region": "충남",
       "reg_period": "2026년12월9일~2027년3월31일",
-      "start_time": "8:00",
-      "description": "2027월드런 마라톤 페스타 풍성한 기념품!",
       "reg_start": "2026-12-09",
       "reg_end": "2027-03-31",
+      "start_time": "8:00",
+      "description": "2027월드런 마라톤 페스타 풍성한 기념품!",
       "added_at": "2026-12-10"
     },
     {
@@ -1597,10 +1597,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42034",
       "region": "충북",
       "reg_period": "2027년1월1일~2027년2월28일",
-      "start_time": "15:00",
-      "description": "대통령 옛별장 청남대에서 마음껏 달리며 자신의 한계에 도전하고 오래도록 기억에 남을 추억을 만들어 가시기 바랍니다.",
       "reg_start": "2027-01-01",
       "reg_end": "2027-02-28",
+      "start_time": "15:00",
+      "description": "대통령 옛별장 청남대에서 마음껏 달리며 자신의 한계에 도전하고 오래도록 기억에 남을 추억을 만들어 가시기 바랍니다.",
       "added_at": "2026-12-10"
     },
     {
@@ -1637,10 +1637,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42037",
       "region": "서울",
       "reg_period": "2026년12월9일~2027년4월4일",
-      "start_time": "09:00",
-      "description": "본 대회는 러너들이 가장 사랑하는 코스 중 하나인 안양천변을 따라, 흐드러지게 핀 벚꽃 사이를 달리는 최고의 봄 축제입니다.",
       "reg_start": "2026-12-09",
       "reg_end": "2027-04-04",
+      "start_time": "09:00",
+      "description": "본 대회는 러너들이 가장 사랑하는 코스 중 하나인 안양천변을 따라, 흐드러지게 핀 벚꽃 사이를 달리는 최고의 봄 축제입니다.",
       "added_at": "2026-12-10"
     },
     {
@@ -1837,10 +1837,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42038",
       "region": "서울",
       "reg_period": "2026년12월9일~2027년5월16일",
-      "start_time": "09:00",
-      "description": "장미가 피어진 안양천을 따라 걷고 달리며 계절을 만나는 마라톤입니다.\n기록보다 과정에 집중하는 도심 속 러닝축제에서 장미길과 함께 특별한 하루를 경험해 보세요.",
       "reg_start": "2026-12-09",
       "reg_end": "2027-05-16",
+      "start_time": "09:00",
+      "description": "장미가 피어진 안양천을 따라 걷고 달리며 계절을 만나는 마라톤입니다.\n기록보다 과정에 집중하는 도심 속 러닝축제에서 장미길과 함께 특별한 하루를 경험해 보세요.",
       "added_at": "2026-12-10"
     },
     {
