@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T00:49:10",
+  "collected_at": "2026-12-11T06:17:36",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 104,
   "races": [
@@ -444,26 +444,6 @@
       "added_at": "2026-09-05"
     },
     {
-      "id": "roadrun-41642",
-      "name": "부산금정산성트레일",
-      "date": "2026-12-13",
-      "events": "18km,10km",
-      "location": "금정산성공원",
-      "organizer": "파브코리아/명품",
-      "phone": "010-3526-9120",
-      "homepage": "http://www.mtrailrun.kr/",
-      "detail_no": "41642",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41642",
-      "region": "서울",
-      "reg_period": "2026년6월15일~2026년8월20일",
-      "reg_start": "2026-06-15",
-      "reg_end": "2026-08-20",
-      "start_time": "08:00",
-      "description": "서울의 랜드마크 로드이자\n자연과 역사가 어우러진 아름다운 한양도성 길을\n탐방하는 트레일런대회를 개최합니다..",
-      "added_at": "2026-09-05"
-    },
-    {
       "id": "roadrun-41935",
       "name": "2026 시즌마감마라톤대회",
       "date": "2026-12-13",
@@ -682,6 +662,26 @@
       "start_time": "09:30",
       "description": "제 21회 여수해양마라톤",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-41642",
+      "name": "광주 무등산트레일",
+      "date": "2027-01-17",
+      "events": "20km,12km",
+      "location": "증심사버스종점 표지석앞",
+      "organizer": "파브코리아/명품",
+      "phone": "010-3526-9120",
+      "homepage": "http://www.mtrailrun.kr/",
+      "detail_no": "41642",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41642",
+      "region": "서울",
+      "reg_period": "2026년6월15일~2026년8월20일",
+      "reg_start": "2026-06-15",
+      "reg_end": "2026-08-20",
+      "start_time": "08:00",
+      "description": "서울의 랜드마크 로드이자\n자연과 역사가 어우러진 아름다운 한양도성 길을\n탐방하는 트레일런대회를 개최합니다..",
+      "added_at": "2026-09-05"
     },
     {
       "id": "roadrun-41957",
