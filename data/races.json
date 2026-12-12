@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T11:43:33",
+  "collected_at": "2026-12-12T17:40:27",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 104,
   "races": [
@@ -584,26 +584,6 @@
       "added_at": "2026-12-08"
     },
     {
-      "id": "roadrun-41744",
-      "name": "2027 서울 불암산트레일",
-      "date": "2027-01-09",
-      "events": "12km",
-      "location": "불암산자연공원관리사무소",
-      "organizer": "명품/파브코리아",
-      "phone": "010-3526-9120",
-      "homepage": "http://www.mtrailrun.kr/",
-      "detail_no": "41744",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41744",
-      "region": "서울",
-      "reg_period": "2026년11월28일~2027년1월8일",
-      "reg_start": "2026-11-28",
-      "reg_end": "2027-01-08",
-      "start_time": "09:00",
-      "description": "불암산 둘레길과 정상을 지나는 코스입니다",
-      "added_at": "2026-12-08"
-    },
-    {
       "id": "roadrun-41975",
       "name": "제19회 제천의림지삼한초록길 알몸마라톤",
       "date": "2027-01-10",
@@ -821,6 +801,26 @@
       "reg_end": "2027-01-27",
       "start_time": "09:00",
       "description": "🍫 달콤한 즐거움이 가득한 초코런 마라톤대회! 🏃‍♂️\n2월 14일 발렌타인데이, 달콤한 초콜릿과 함께하는 특별한 러닝 축제!\n연인뿐만 아니라 가족, 친구, 동료 누구나 함께 즐길 수 있는 초코런!\n달리고, 즐기고, 초콜릿까지!\n달콤한 추억을 만드는 초코런에 여러분을 초대합니다!",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-41744",
+      "name": "2027 대구 붕어빵트레일",
+      "date": "2027-02-14",
+      "events": "22km,10km",
+      "location": "앞산 강당골입구",
+      "organizer": "파브코리아/명품",
+      "phone": "010-3526-9120",
+      "homepage": "http://www.mtrailrun.kr/",
+      "detail_no": "41744",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=41744",
+      "region": "서울",
+      "reg_period": "2026년11월28일~2027년1월8일",
+      "reg_start": "2026-11-28",
+      "reg_end": "2027-01-08",
+      "start_time": "09:00",
+      "description": "불암산 둘레길과 정상을 지나는 코스입니다",
       "added_at": "2026-12-08"
     },
     {
