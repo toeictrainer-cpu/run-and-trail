@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-13T04:58:14",
+  "collected_at": "2026-12-13T09:27:25",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 104,
+  "count": 105,
   "races": [
     {
       "id": "roadrun-41941",
@@ -1622,6 +1622,26 @@
       "start_time": "8:30분출방",
       "description": "홈페이지 수정중입니다.",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-42041",
+      "name": "2027 고래마라톤",
+      "date": "2027-04-11",
+      "events": "하프,10km,5km",
+      "location": "울산광역시 태화강 둔치",
+      "organizer": "울산광역시 남구육상연맹",
+      "phone": "010-4586-6945",
+      "homepage": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
+      "detail_no": "42041",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42041",
+      "region": "울산",
+      "reg_period": "2026년12월21일~2026년4월11일",
+      "start_time": "오전",
+      "description": "울산 태화강을 따라 달리는 2027 고래마라톤에 초대합니다.\n■ 대회 일시 및 장소\n2027년 4월 11일(일), 울산 태화강 둔치(태화교 밑)\n개회식 07:30 / 하프 출발 08:00 / 10km 출발 08:10 / 5km 출발 08:20\n■ 접수 및 참가비\n2026년 12월 21일(월) 09:00부터 접수하며, 3,000명 최종 접수 완료 시 마감합니다.\n하프 35,000원 / 10km 30,000원 / 5km 25,000원\n■ 기념품 및 기록\n기념 티셔츠, 배번호, 완주메달, 간식 등을 제공합니다. 티셔츠와 배번호&기록칩은",
+      "reg_start": "2026-12-21",
+      "reg_end": "2026-04-11",
+      "added_at": "2026-12-13"
     },
     {
       "id": "roadrun-42037",
