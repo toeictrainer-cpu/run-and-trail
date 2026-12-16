@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-15T22:33:26",
+  "collected_at": "2026-12-16T03:18:17",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 110,
   "races": [
@@ -1905,7 +1905,7 @@
     },
     {
       "id": "roadrun-42044",
-      "name": "2027 선문대 희망나눔 마라톤",
+      "name": "2027 아산 이봉주 희망나눔 마라톤",
       "date": "2027-05-16",
       "events": "10km,5km",
       "location": "선문대학교",
