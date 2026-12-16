@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-16T13:55:22",
+  "collected_at": "2026-12-16T18:30:06",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 110,
+  "count": 113,
   "races": [
     {
       "id": "roadrun-41941",
@@ -1704,6 +1704,26 @@
       "added_at": "2026-12-08"
     },
     {
+      "id": "roadrun-42050",
+      "name": "2027 무안 해안 노을길 걷기 및 마라톤",
+      "date": "2027-04-17",
+      "events": "하프,10km,5km",
+      "location": "무안 낙지공원",
+      "organizer": "전국마라톤협회",
+      "phone": "042-638-1080",
+      "homepage": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+      "detail_no": "42050",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42050",
+      "region": "전남",
+      "reg_period": "2026년12월16일~2027년3월31일",
+      "start_time": "9:00",
+      "description": "2027 무안 해안 노을길 마라톤에 초대합니다.",
+      "reg_start": "2026-12-16",
+      "reg_end": "2027-03-31",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": "roadrun-41930",
       "name": "제6회 산악울트라 UTMB,ITRA",
       "date": "2027-04-17",
@@ -1722,6 +1742,26 @@
       "start_time": "09:00",
       "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.\n대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다.",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-42049",
+      "name": "2027 송도이봉주 마라톤",
+      "date": "2027-04-18",
+      "events": "하프,10km,5km",
+      "location": "인천대학교 송도캠퍼스",
+      "organizer": "인천광역시육상연맹",
+      "phone": "00-1866-1718",
+      "homepage": "http://runsongdo.co.kr",
+      "detail_no": "42049",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42049",
+      "region": "인천",
+      "reg_period": "2026년12월22일~2027년3월19일",
+      "start_time": "08:00",
+      "description": "2026.12.22일 오후2시 오픈!\n조기마감 될 수 있습니다.",
+      "reg_start": "2026-12-22",
+      "reg_end": "2027-03-19",
+      "added_at": "2026-12-16"
     },
     {
       "id": "roadrun-42021",
@@ -1842,6 +1882,26 @@
       "start_time": "08:00",
       "description": "포항을 대표하는 마라톤대회입니다.\n강변,해변을 달리는 세계적인 마라톤코스입니다.\n모든 달림이들이 최고기록을 달성할수 있는 대회 입니다",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-42028",
+      "name": "제5회 덕유산 육십령 구천동종주",
+      "date": "2027-05-02",
+      "events": "33km",
+      "location": "육십령휴게소",
+      "organizer": "(사)한국산악마라톤연맹",
+      "phone": "02-424-2195",
+      "homepage": "http://koreatrail.net",
+      "detail_no": "42028",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42028",
+      "region": "경남",
+      "reg_period": "2026년12월8일~2027년4월31일",
+      "start_time": "03:00",
+      "description": "제5회 덕유산 육십령–구천동 종주 Climbathon\n함께 달리면 멀리 갈 수 있습니다.\n백두대간의 장엄한 능선, 덕유산을 한 번에 넘는 도전이 시작됩니다.\n경남과 전북의 경계인 육십령에서 출발해 남덕유산, 삿갓봉, 무룡산을 지나고, 덕유산 최고봉 향적봉(1,614m)을 넘어 무주구천동까지 이어지는 약 33km 육구종주 코스를 달립니다.\n해발 1,000m가 넘는 고원 능선을 따라 펼쳐지는 탁 트인 조망, 굽이치는 산줄기, 그리고 구천동 계곡으로 내려서는 마지막 길까지. 덕유산의 모든 얼굴을 하루 안에 만나는 특별한 레이스입니다.\n기",
+      "reg_start": "2026-12-08",
+      "reg_end": "2027-04-30",
+      "added_at": "2026-12-16"
     },
     {
       "id": "roadrun-42048",
