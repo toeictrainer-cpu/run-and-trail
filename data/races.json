@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-19T01:01:27",
+  "collected_at": "2026-12-19T08:51:37",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 116,
+  "count": 117,
   "races": [
     {
       "id": "roadrun-41941",
@@ -1882,6 +1882,26 @@
       "start_time": "07:30",
       "description": "오션뷰 코스\n하프 남여 우승자 SC홍콩마라톤 티켓\n마라톤파크 성명 동판 전시(참가자 전원)",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-42055",
+      "name": "2027 서천마라톤",
+      "date": "2027-04-24",
+      "events": "하프,10km,5km,3km가족런",
+      "location": "서천종합운동장",
+      "organizer": "서천군체육회. 서천육상연맹",
+      "phone": "02-2647-4488",
+      "homepage": "http://scrun.co.kr/",
+      "detail_no": "42055",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42055",
+      "region": "충남",
+      "reg_period": "2026년12월22일~2027년2월28일",
+      "start_time": "08:30분",
+      "description": "이봉주 선수와 함께하는 \"2027 서천마라톤\"에 마라톤가족 여러분을 모십니다\n가족이 함께하는 3km 가족런에도 많은 관심 부탁 드립니다",
+      "reg_start": "2026-12-22",
+      "reg_end": "2027-02-28",
+      "added_at": "2026-12-19"
     },
     {
       "id": "roadrun-41946",
