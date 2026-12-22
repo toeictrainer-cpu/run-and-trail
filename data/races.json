@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T21:22:58",
+  "collected_at": "2026-12-22T03:02:33",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 117,
   "races": [
@@ -767,7 +767,7 @@
       "id": "roadrun-41931",
       "name": "2027 전마협 고흥 누리호 마라톤대회",
       "date": "2027-02-13",
-      "events": "10km,5km",
+      "events": "하프,10km,5km",
       "location": "고흥만 수변노을공원",
       "organizer": "전국마라톤협회",
       "phone": "042- 638-1080",
@@ -1347,7 +1347,7 @@
       "id": "roadrun-41986",
       "name": "제28회 이천 도자기 마라톤",
       "date": "2027-03-14",
-      "events": "하프,10km",
+      "events": "하프,10km,5km",
       "location": "이천종합운동장",
       "organizer": "이천시체육회",
       "phone": "042-638-1080",
@@ -1627,7 +1627,7 @@
       "id": "roadrun-42040",
       "name": "2027 월드런 마라톤 페스타",
       "date": "2027-04-10",
-      "events": "풀,하프,10km,5km",
+      "events": "풀,하프,10km,4km",
       "location": "금산세계인삼엑스포광장",
       "organizer": "전국마라톤협회",
       "phone": "042- 638-1080",
