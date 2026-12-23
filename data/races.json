@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-23T01:58:07",
+  "collected_at": "2026-12-23T09:29:50",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 117,
+  "count": 118,
   "races": [
     {
       "id": "roadrun-41941",
@@ -1142,6 +1142,26 @@
       "start_time": "09:00",
       "description": "2027년 3월 6일(토) 아침, 겨울을 지나 새봄을 맞는 안양천에서 여러분과 출발선에 섭니다. 첫 마라톤에 도전하는 분도, 새로운 기록을 준비해 온 분도 각자의 페이스로 안양천의 봄을 느껴보시기 바랍니다.",
       "added_at": "2026-12-10"
+    },
+    {
+      "id": "roadrun-42059",
+      "name": "김해 부추 마라톤",
+      "date": "2027-03-06",
+      "events": "하프,10km,5km",
+      "location": "김해대동생태체육공원 축구장",
+      "organizer": "김해대동면체육회, 전국러닝협회",
+      "phone": "042-710-2058",
+      "homepage": "http://www.gimhae-buchu.kr/",
+      "detail_no": "42059",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42059",
+      "region": "경남",
+      "reg_period": "2026년12월22일~2027년2월24일",
+      "start_time": "09:00",
+      "description": "러닝과 마라톤을 사랑하는 여러분을 「2027 김해 부추 마라톤」에 초대합니다.",
+      "reg_start": "2026-12-22",
+      "reg_end": "2027-02-24",
+      "added_at": "2026-12-23"
     },
     {
       "id": "roadrun-41959",
