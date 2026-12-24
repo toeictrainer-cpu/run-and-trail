@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T19:24:12",
+  "collected_at": "2026-12-24T02:16:21",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 126,
   "races": [
@@ -1625,7 +1625,7 @@
     },
     {
       "id": "roadrun-42060",
-      "name": "2027 영암벚꽃마라톤",
+      "name": "2027 제2회 영암벚꽃전국마라톤대회",
       "date": "2027-04-03",
       "events": "10km,5km",
       "location": "왕인박사유적지 일원",
