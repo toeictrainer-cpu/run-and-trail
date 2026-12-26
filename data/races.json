@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T09:21:05",
+  "collected_at": "2026-12-26T14:32:06",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 126,
   "races": [
@@ -1147,7 +1147,7 @@
       "id": "roadrun-42039",
       "name": "2027 안양천 새봄맞이 마라톤",
       "date": "2027-03-06",
-      "events": "하프,10km,5km",
+      "events": "하프,10km,5km,32 km",
       "location": "신정교 하부 영롱이 억새구장",
       "organizer": "(사)국민성공시대",
       "phone": "02-569-5551",
