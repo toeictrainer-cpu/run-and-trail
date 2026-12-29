@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T04:07:49",
+  "collected_at": "2026-12-29T10:22:37",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 126,
   "races": [
@@ -644,26 +644,6 @@
       "added_at": "2026-12-23"
     },
     {
-      "id": "roadrun-42064",
-      "name": "2027 똥바람 알통구보대회",
-      "date": "2027-01-23",
-      "events": "6.32km",
-      "location": "철원군 승일공원 일원",
-      "organizer": "(재)철원문화재단",
-      "phone": "031-821-9902",
-      "homepage": "http://winterrun.co.kr",
-      "detail_no": "42064",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42064",
-      "region": "강원",
-      "reg_period": "2026년12월24일~2027년1월15일",
-      "reg_start": "2026-12-24",
-      "reg_end": "2027-01-15",
-      "start_time": "오후",
-      "description": "2027년 겨울을 맞이해 2027 철원 똥바람 알통구보대회를 개최합니다\n접수는 2026년 12월 24일 오전 10시부터 시작됩니다\n많은 참여바랍니다\n감사합니다",
-      "added_at": "2026-12-23"
-    },
-    {
       "id": "roadrun-41957",
       "name": "2027 북극곰 마라톤",
       "date": "2027-01-23",
@@ -702,6 +682,26 @@
       "start_time": "08:00",
       "description": "스노우트레일런 태백 2027\n눈 덮인 태백의 운탄고도길을 달리다\n태백의 겨울을 가장 아름답게 만날 수 있는 길, 운탄고도길.\n스노우트레일런 태백 2027은 새하얀 눈으로 덮인 운탄고도길을 따라 달리며, 겨울 산이 선사하는 특별한 풍경과 트레일 러닝의 즐거움을 함께 나누는 축제입니다",
       "added_at": "2026-12-08"
+    },
+    {
+      "id": "roadrun-42064",
+      "name": "2027 똥바람 알통구보대회",
+      "date": "2027-01-30",
+      "events": "6.32km",
+      "location": "철원군 승일공원 일원",
+      "organizer": "(재)철원문화재단",
+      "phone": "031-821-9902",
+      "homepage": "http://winterrun.co.kr",
+      "detail_no": "42064",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42064",
+      "region": "강원",
+      "reg_period": "2026년12월24일~2027년1월15일",
+      "reg_start": "2026-12-24",
+      "reg_end": "2027-01-15",
+      "start_time": "오후",
+      "description": "2027년 겨울을 맞이해 2027 철원 똥바람 알통구보대회를 개최합니다\n접수는 2026년 12월 24일 오전 10시부터 시작됩니다\n많은 참여바랍니다\n감사합니다",
+      "added_at": "2026-12-23"
     },
     {
       "id": "roadrun-41993",
