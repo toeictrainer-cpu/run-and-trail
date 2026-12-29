@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-29T16:03:20",
+  "collected_at": "2026-12-29T20:33:25",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 132,
   "races": [
@@ -957,10 +957,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42077",
       "region": "충남",
       "reg_period": "2026년12월29일~2027년2월10일",
-      "start_time": "AM",
-      "description": "2027년 2월 28일 아산 현충사에서 열리는 이순신 기부런 페스타! 10km, 5km 달리기와 3km 걷기를 통해 건강과 나눔의 가치를 함께 실천해 보세요.",
       "reg_start": "2026-12-29",
       "reg_end": "2027-02-10",
+      "start_time": "AM",
+      "description": "2027년 2월 28일 아산 현충사에서 열리는 이순신 기부런 페스타! 10km, 5km 달리기와 3km 걷기를 통해 건강과 나눔의 가치를 함께 실천해 보세요.",
       "added_at": "2026-12-29"
     },
     {
@@ -1517,10 +1517,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42073",
       "region": "경기",
       "reg_period": "2026년12월28일~2026년2월28일",
-      "start_time": "09:00",
-      "description": "2027년 봄바람 유러닝페스타가 다시 돌아옵니다.\n많은 관심부탁드립니다^^",
       "reg_start": "2026-12-28",
       "reg_end": "2026-02-28",
+      "start_time": "09:00",
+      "description": "2027년 봄바람 유러닝페스타가 다시 돌아옵니다.\n많은 관심부탁드립니다^^",
       "added_at": "2026-12-29"
     },
     {
@@ -1937,10 +1937,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42070",
       "region": "대구",
       "reg_period": "2027년1월20일~2027년2월26일",
-      "start_time": "08:00",
-      "description": "제20회 영남일보 국제 하프마라톤대회\n많은 참여 부탁 드립니다.\n선착순 10,000명 조기 마감 될수 있습니다.\n접수일정은 변경될수 있습니다.",
       "reg_start": "2027-01-20",
       "reg_end": "2027-02-26",
+      "start_time": "08:00",
+      "description": "제20회 영남일보 국제 하프마라톤대회\n많은 참여 부탁 드립니다.\n선착순 10,000명 조기 마감 될수 있습니다.\n접수일정은 변경될수 있습니다.",
       "added_at": "2026-12-29"
     },
     {
@@ -1997,10 +1997,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42068",
       "region": "충남",
       "reg_period": "2026년12월21일~2027년3월31일",
-      "start_time": "10;00",
-      "description": "신정호를 출발하여 광덕산까지 임도 및 등산로를 왕복합니다.\n45킬로는 셔틀버스로 넋티고개까지 이동하여 신정호로 달립니다.\n25킬로는 각흘고개에서 출발하여 신정호로 골인합니다.",
       "reg_start": "2026-12-21",
       "reg_end": "2027-03-31",
+      "start_time": "10;00",
+      "description": "신정호를 출발하여 광덕산까지 임도 및 등산로를 왕복합니다.\n45킬로는 셔틀버스로 넋티고개까지 이동하여 신정호로 달립니다.\n25킬로는 각흘고개에서 출발하여 신정호로 골인합니다.",
       "added_at": "2026-12-29"
     },
     {
@@ -2157,10 +2157,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42071",
       "region": "경북",
       "reg_period": "2027년1월27일~2027년3월5일",
-      "start_time": "08:00",
-      "description": "2027 제1회 안동낙동강마라톤대회\n많은 참여 부탁 드립니다.\n접수 일정은 변경될수 있습니다.",
       "reg_start": "2027-01-27",
       "reg_end": "2027-03-05",
+      "start_time": "08:00",
+      "description": "2027 제1회 안동낙동강마라톤대회\n많은 참여 부탁 드립니다.\n접수 일정은 변경될수 있습니다.",
       "added_at": "2026-12-29"
     },
     {
@@ -2257,10 +2257,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42069",
       "region": "대전",
       "reg_period": "2027년1월1일~2027년3월31일",
-      "start_time": "6:00~19:00",
-      "description": "2027년 동서트레일 개통에 맞춰 대덕구 계족산 일원에서 동서트레일을 달리는 첫 산\n트레일러닝 대회\nUTMB index, ITRA Point",
       "reg_start": "2027-01-01",
       "reg_end": "2027-03-31",
+      "start_time": "6:00~19:00",
+      "description": "2027년 동서트레일 개통에 맞춰 대덕구 계족산 일원에서 동서트레일을 달리는 첫 산\n트레일러닝 대회\nUTMB index, ITRA Point",
       "added_at": "2026-12-29"
     },
     {
@@ -2597,10 +2597,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42076",
       "region": "충남",
       "reg_period": "2027년3월2일~2027년4월13일",
-      "start_time": "08:00",
-      "description": "-국민마라토너 이봉주 선수의 출신(학교)의 홍성군에서 이봉주선수와 함께합니다",
       "reg_start": "2027-03-02",
       "reg_end": "2027-04-13",
+      "start_time": "08:00",
+      "description": "-국민마라토너 이봉주 선수의 출신(학교)의 홍성군에서 이봉주선수와 함께합니다",
       "added_at": "2026-12-29"
     },
     {
