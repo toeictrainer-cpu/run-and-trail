@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T10:13:15",
+  "collected_at": "2026-12-30T15:38:32",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 133,
   "races": [
@@ -2257,10 +2257,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42079",
       "region": "서울",
       "reg_period": "2026년12월30일~2027년5월14일",
-      "start_time": "08:00",
-      "description": "서울 한강을 가로 지르는 다리 전부를 두다리로 뛰어 건너는 특별한 경험!!\n대한민국의 대동맥 한강 위에 수많은 사연을 품고 서 있는 대교들,\n푸른 강물을 굽이 굽이 안고 뻗은 강변 주로, 하루 종일 '계절의 여왕' 5월의 정취를 마음껏 즐기며 달려 봅시다.\n새처럼 자유롭게 Free As A Bird, FAAB와 명품트레일런이 함께하는 서울 한강다리 20개 완주대회에 러너들을 초대합니다.",
       "reg_start": "2026-12-30",
       "reg_end": "2027-05-14",
+      "start_time": "08:00",
+      "description": "서울 한강을 가로 지르는 다리 전부를 두다리로 뛰어 건너는 특별한 경험!!\n대한민국의 대동맥 한강 위에 수많은 사연을 품고 서 있는 대교들,\n푸른 강물을 굽이 굽이 안고 뻗은 강변 주로, 하루 종일 '계절의 여왕' 5월의 정취를 마음껏 즐기며 달려 봅시다.\n새처럼 자유롭게 Free As A Bird, FAAB와 명품트레일런이 함께하는 서울 한강다리 20개 완주대회에 러너들을 초대합니다.",
       "added_at": "2026-12-30"
     },
     {
@@ -2597,10 +2597,10 @@
       "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42078",
       "region": "경기",
       "reg_period": "2027년3월8일~2027년5월31일",
-      "start_time": "08:30",
-      "description": "청청지역 가평군에서 제20회 기념으로 열리는 자라섬마라톤대회에 마라톤\n가족여러분을 초대합니다",
       "reg_start": "2027-03-08",
       "reg_end": "2027-05-31",
+      "start_time": "08:30",
+      "description": "청청지역 가평군에서 제20회 기념으로 열리는 자라섬마라톤대회에 마라톤\n가족여러분을 초대합니다",
       "added_at": "2026-12-30"
     },
     {
