@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-29T20:33:25",
+  "collected_at": "2026-12-30T02:27:33",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 132,
+  "count": 131,
   "races": [
     {
       "id": "roadrun-41941",
@@ -942,26 +942,6 @@
       "start_time": "08:00",
       "description": "-수익금중 소아암어린이 치료비로 기부하는 \"희망드림\" 행사입니다",
       "added_at": "2026-12-08"
-    },
-    {
-      "id": "roadrun-42077",
-      "name": "2027 이순신 기부런 페스타",
-      "date": "2027-02-28",
-      "events": "10km,5km,걷기",
-      "location": "충남 현충사",
-      "organizer": "주식회사 오소컴퍼니",
-      "phone": "010-4985-5878",
-      "homepage": "http://asanrun.imweb.me",
-      "detail_no": "42077",
-      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
-      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42077",
-      "region": "충남",
-      "reg_period": "2026년12월29일~2027년2월10일",
-      "reg_start": "2026-12-29",
-      "reg_end": "2027-02-10",
-      "start_time": "AM",
-      "description": "2027년 2월 28일 아산 현충사에서 열리는 이순신 기부런 페스타! 10km, 5km 달리기와 3km 걷기를 통해 건강과 나눔의 가치를 함께 실천해 보세요.",
-      "added_at": "2026-12-29"
     },
     {
       "id": "roadrun-41976",
