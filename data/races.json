@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-31T02:12:09",
+  "collected_at": "2026-12-31T10:06:26",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
-  "count": 133,
+  "count": 135,
   "races": [
     {
       "id": "roadrun-41941",
@@ -1724,6 +1724,26 @@
       "added_at": "2026-12-23"
     },
     {
+      "id": "roadrun-42081",
+      "name": "2027 MBN 상주 벚꽃 마라톤",
+      "date": "2027-04-04",
+      "events": "하프,10km,5km",
+      "location": "상주시민운동장",
+      "organizer": "MBN, 매일경제, JCI 상주청년회의소",
+      "phone": "02-6052-0221",
+      "homepage": "http://marathon-mbnsj.com",
+      "detail_no": "42081",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42081",
+      "region": "경북",
+      "reg_period": "2027년1월4일~2027년1월31일",
+      "start_time": "07:30",
+      "description": "상주 도심을 가로지르는 최초의 코스",
+      "reg_start": "2027-01-04",
+      "reg_end": "2027-01-31",
+      "added_at": "2026-12-31"
+    },
+    {
       "id": "roadrun-41984",
       "name": "2027 영주소백산마라톤",
       "date": "2027-04-04",
@@ -2184,6 +2204,26 @@
       "added_at": "2026-12-08"
     },
     {
+      "id": "roadrun-42080",
+      "name": "2027 나눔 레이스 인 고양",
+      "date": "2027-05-02",
+      "events": "하프,10km",
+      "location": "고양종합운동장(예정)",
+      "organizer": "나눔레이스조직위",
+      "phone": "02-2135-1297",
+      "homepage": "http://k-player.or.kr/goyang2027",
+      "detail_no": "42080",
+      "source": "http://www.roadrun.co.kr/schedule/list.php (발견용)",
+      "source_detail": "http://www.roadrun.co.kr/schedule/view.php?no=42080",
+      "region": "경기",
+      "reg_period": "2026년12월30일~2027년1월30일",
+      "start_time": "08:00",
+      "description": "2026나눔레이스 인 용인에 이어 2027나눔레이스 인 고양에서 개최됩니다.",
+      "reg_start": "2026-12-30",
+      "reg_end": "2027-01-30",
+      "added_at": "2026-12-31"
+    },
+    {
       "id": "roadrun-42028",
       "name": "제5회 덕유산 육십령 구천동종주",
       "date": "2027-05-02",
@@ -2227,7 +2267,7 @@
       "id": "roadrun-42069",
       "name": "대전 디트레일레이스 스프링 인 대덕",
       "date": "2027-05-08",
-      "events": "10km,50K,28K",
+      "events": "하프,10km,65K,50K",
       "location": "대덕구 장동 계족산 황토길입구",
       "organizer": "사단법인 대전산악연맹",
       "phone": "042-544-3809",
@@ -2247,7 +2287,7 @@
       "id": "roadrun-42079",
       "name": "FAAB 한강 브릿지런",
       "date": "2027-05-15",
-      "events": "65km",
+      "events": "65km,15km",
       "location": "구리 한강 시민공원",
       "organizer": "파브코리아",
       "phone": "010-3526-9120",
