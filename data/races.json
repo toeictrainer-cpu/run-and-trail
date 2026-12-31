@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T19:59:12",
+  "collected_at": "2026-12-31T02:12:09",
   "source": "http://www.roadrun.co.kr/schedule/list.php",
   "count": 133,
   "races": [
@@ -1965,7 +1965,7 @@
     },
     {
       "id": "roadrun-42068",
-      "name": "제4회 아산신정호 트레일",
+      "name": "제4회 아산신정호 울트라 트레일런",
       "date": "2027-04-17",
       "events": "100km,45km,25km",
       "location": "아산신정호 국민관광지",
